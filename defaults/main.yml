@@ -217,7 +217,7 @@ octavia_pip_packages:
   - python-novaclient
   - python-openstackclient
   - python-octaviaclient
-  - "git+{{ octavia_git_repo }}@{{ octavia_git_install_branch }}#egg=octavia"
+  - "octavia@git+{{ octavia_git_repo }}@{{ octavia_git_install_branch }}"
   - systemd-python
   - "tooz[{{ octavia_coordination_driver }}]"
 
@@ -225,7 +225,7 @@ octavia_pip_packages:
 octavia_user_pip_packages: []
 
 octavia_optional_ovn_octavia_provider_pip_packages:
-  - "git+{{ octavia_ovn_octavia_provider_git_repo }}@{{ octavia_ovn_octavia_provider_git_install_branch }}#egg=ovn-octavia-provider"
+  - "ovn-octavia-provider@git+{{ octavia_ovn_octavia_provider_git_repo }}@{{ octavia_ovn_octavia_provider_git_install_branch }}"
 
 # Memcached override
 octavia_memcached_servers: "{{ memcached_servers }}"
